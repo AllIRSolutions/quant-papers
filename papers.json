@@ -1,0 +1,812 @@
+[
+ {
+  "name": "Deep hedging",
+  "desc": "Buehler and coauthors. A network hedges an option by trading the underlying, without a closed-form model of the price.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/1802.03042"
+ },
+ {
+  "name": "101 Formulaic Alphas",
+  "desc": "Kakushadze's catalog of short alpha formulas. Each one is a definition. None of them is a tested edge.",
+  "category": "Factors",
+  "url": "https://arxiv.org/abs/1601.00991"
+ },
+ {
+  "name": "Time-series momentum with networks",
+  "desc": "Applies deep networks to time-series momentum. The title is the method. The paper is not a live system.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/1904.04912"
+ },
+ {
+  "name": "Market making via reinforcement learning",
+  "desc": "Trains a reinforcement-learning agent to quote a book. A research setup, not a broker bot you should turn on.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/1804.04216"
+ },
+ {
+  "name": "Deep RL for algorithmic trading",
+  "desc": "A review of deep reinforcement learning applied to algorithmic trading. Read it as a map of papers, not a strategy.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/2106.00123"
+ },
+ {
+  "name": "Slow momentum, fast reversion",
+  "desc": "A strategy paper that mixes a slow momentum signal, a fast reversion signal, and changepoint detection.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/2105.13727"
+ },
+ {
+  "name": "LOB sequence classification",
+  "desc": "Classifies the next move of a limit-order book with a recurrent network. The label is the next tick, not a profit.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/1707.05642"
+ },
+ {
+  "name": "LOB deep-learning benchmark",
+  "desc": "A benchmark of deep models that forecast a stock's trend from the limit-order book. Compare models, do not copy a claim.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/2308.01915"
+ },
+ {
+  "name": "Limit order books",
+  "desc": "A survey of how limit-order books are modelled: arrivals, cancellations and the price that comes out of them.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/1012.0349"
+ },
+ {
+  "name": "Price jumps in the book",
+  "desc": "Predicts short-horizon price jumps from the state of a limit-order book. A classification paper, not an order ticket.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/1204.1381"
+ },
+ {
+  "name": "Limit-order-book simulations",
+  "desc": "A review of simulators that replay or generate a limit-order book. Useful when a candle backtest is too coarse.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/2402.17359"
+ },
+ {
+  "name": "Trading rules without backtesting",
+  "desc": "A paper on choosing a trading rule without running it on history. Read the method. Do not treat the title as permission to skip a test.",
+  "category": "Risk",
+  "url": "https://arxiv.org/abs/1408.1159"
+ },
+ {
+  "name": "A market simulator for small samples",
+  "desc": "A data-driven market simulator aimed at settings where the history you have is short.",
+  "category": "Risk",
+  "url": "https://arxiv.org/abs/2006.14498"
+ },
+ {
+  "name": "Hedging under rough volatility",
+  "desc": "How a hedge changes when volatility is rough, meaning it has a jagged path rather than a smooth one.",
+  "category": "Risk",
+  "url": "https://arxiv.org/abs/2105.04073"
+ },
+ {
+  "name": "Universal portfolios",
+  "desc": "Connects Cover's universal portfolios to stochastic portfolio theory. A theory paper about growth, not a screener.",
+  "category": "Portfolio",
+  "url": "https://arxiv.org/abs/1510.02808"
+ },
+ {
+  "name": "N-BEATS",
+  "desc": "A general forecasting model that stacks basis expansions so the forecast can be read. Not written as a trading system.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/1905.10437"
+ },
+ {
+  "name": "Portfolio selection",
+  "desc": "Markowitz, 1952. Mean and variance as the description of a portfolio, and the frontier that follows.",
+  "category": "Classics",
+  "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory"
+ },
+ {
+  "name": "Capital asset pricing model",
+  "desc": "Sharpe, 1964. Expected excess return as beta times the market premium, under the model's assumptions.",
+  "category": "Classics",
+  "url": "https://doi.org/10.1111/j.1540-6261.1964.tb02865.x"
+ },
+ {
+  "name": "Black-Scholes-Merton",
+  "desc": "Black and Scholes, 1973. A closed-form price for a European option under geometric Brownian motion.",
+  "category": "Classics",
+  "url": "https://doi.org/10.1086/260062"
+ },
+ {
+  "name": "Efficient capital markets",
+  "desc": "Fama, 1970. The statement of weak, semi-strong and strong efficiency, and what each one rules out.",
+  "category": "Classics",
+  "url": "https://doi.org/10.1111/j.1540-6261.1970.tb00518.x"
+ },
+ {
+  "name": "Efficient-market hypothesis",
+  "desc": "A short map of the hypothesis and the evidence cited against each version of it.",
+  "category": "Classics",
+  "url": "https://en.wikipedia.org/wiki/Efficient-market_hypothesis"
+ },
+ {
+  "name": "Arbitrage pricing theory",
+  "desc": "Ross's factor model: expected return as a sum of risk premia, with no riskless arbitrage left on the table.",
+  "category": "Classics",
+  "url": "https://en.wikipedia.org/wiki/Arbitrage_pricing_theory"
+ },
+ {
+  "name": "Prospect theory",
+  "desc": "Kahneman and Tversky, 1979. People weight losses and gains differently from expected-utility theory.",
+  "category": "Classics",
+  "url": "https://en.wikipedia.org/wiki/Prospect_theory"
+ },
+ {
+  "name": "The cross-section of expected returns",
+  "desc": "Fama and French, 1992. Size and book-to-market line up with average returns. Beta, on its own, does not.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/j.1540-6261.1992.tb04398.x"
+ },
+ {
+  "name": "Common risk factors",
+  "desc": "Fama and French, 1993. The three-factor model: market, size and value, as portfolio returns.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1016/0304-405X(93)90023-5"
+ },
+ {
+  "name": "Five-factor model",
+  "desc": "Fama and French, 2015. Profitability and investment added to the three-factor model.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1016/j.jfineco.2014.10.010"
+ },
+ {
+  "name": "Returns to buying winners",
+  "desc": "Jegadeesh and Titman, 1993. Past 3- to 12-month winners keep beating past losers over the next months.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/j.1540-6261.1993.tb04728.x"
+ },
+ {
+  "name": "Momentum in the four-factor model",
+  "desc": "Carhart, 1997. A momentum factor next to the Fama-French three, used to judge mutual-fund performance.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/j.1540-6261.1997.tb03808.x"
+ },
+ {
+  "name": "Momentum, later",
+  "desc": "Jegadeesh and Titman, 2001. The momentum result in the years after the original paper, including the reversal further out.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/0022-1082.00342"
+ },
+ {
+  "name": "Time series momentum",
+  "desc": "Moskowitz, Ooi and Pedersen. The sign of an asset's own past return, across futures markets.",
+  "category": "Factors",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2089463"
+ },
+ {
+  "name": "Dual momentum",
+  "desc": "Antonacci. Relative strength among assets, with a check against cash before the winner is held.",
+  "category": "Factors",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2042750"
+ },
+ {
+  "name": "Two centuries of trend following",
+  "desc": "Lemp\u00e9ri\u00e8re and coauthors. Trend following on futures over a very long sample, with the cost of the trend measured.",
+  "category": "Factors",
+  "url": "https://arxiv.org/abs/1404.3274"
+ },
+ {
+  "name": "A century of trend-following evidence",
+  "desc": "Hurst, Ooi and Pedersen. Trend following across asset classes over roughly a century of data.",
+  "category": "Factors",
+  "url": "https://www.aqr.com/Insights/Research/Journal-Article/A-Century-of-Evidence-on-Trend-Following-Investing"
+ },
+ {
+  "name": "Gross profitability",
+  "desc": "Novy-Marx, 2013. Gross profit over assets predicts returns as well as, or better than, book-to-market.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1016/j.jfineco.2013.01.003"
+ },
+ {
+  "name": "Betting against beta",
+  "desc": "Frazzini and Pedersen. Low-beta assets against high-beta assets, levered so the book is roughly beta-neutral.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1016/j.jfineco.2013.10.005"
+ },
+ {
+  "name": "Quality minus junk",
+  "desc": "Asness, Frazzini and Pedersen. A composite of profitability, growth, safety and payout, long against short.",
+  "category": "Factors",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2312432"
+ },
+ {
+  "name": "Carry",
+  "desc": "Koijen, Moskowitz, Pedersen and Vrugt. Carry defined across asset classes, not only the FX interest gap.",
+  "category": "Factors",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2298565"
+ },
+ {
+  "name": "Low-volatility anomaly",
+  "desc": "The pattern, associated with Ang, Hodrick, Xing and Zhang, that low recent volatility did not mean low average return.",
+  "category": "Factors",
+  "url": "https://en.wikipedia.org/wiki/Low-volatility_anomaly"
+ },
+ {
+  "name": "Short-horizon reversal",
+  "desc": "Jegadeesh, 1990. Last month's losers against last month's winners, the opposite sign of annual momentum.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/j.1540-6261.1990.tb05110.x"
+ },
+ {
+  "name": "Pairs trading",
+  "desc": "Gatev, Goetzmann and Rouwenhorst. The distance method: trade the pair whose normalised prices stayed closest.",
+  "category": "Factors",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=141615"
+ },
+ {
+  "name": "\u2026and the cross-section of expected returns",
+  "desc": "Harvey, Liu and Zhu. Hundreds of published factors, and a higher t-stat hurdle once you count the trials.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1093/rfs/hhv059"
+ },
+ {
+  "name": "Discount rates",
+  "desc": "Cochrane's presidential address. Expected returns move over time. Price variation is mostly discount-rate variation.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/j.1540-6261.2011.01671.x"
+ },
+ {
+  "name": "The fundamental law",
+  "desc": "Grinold, 1989. The information ratio as roughly the information coefficient times the square root of breadth.",
+  "category": "Portfolio",
+  "url": "https://doi.org/10.2469/faj.v45.n5.30"
+ },
+ {
+  "name": "The 1/N portfolio",
+  "desc": "DeMiguel, Garlappi and Uppal, 2009. Equal weight is hard to beat out of sample once means are estimated.",
+  "category": "Portfolio",
+  "url": "https://doi.org/10.1093/rfs/hhm075"
+ },
+ {
+  "name": "Volatility-managed portfolios",
+  "desc": "Moreira and Muir, 2017. Scale exposure down after realised volatility has been high.",
+  "category": "Portfolio",
+  "url": "https://doi.org/10.1111/jofi.12513"
+ },
+ {
+  "name": "Kelly criterion",
+  "desc": "Kelly, 1956. The fraction of wealth that maximises expected log growth when the edge and the odds are known.",
+  "category": "Portfolio",
+  "url": "https://en.wikipedia.org/wiki/Kelly_criterion"
+ },
+ {
+  "name": "Black-Litterman",
+  "desc": "Black and Litterman, 1992. Start from the market portfolio and tilt only where you write down a view.",
+  "category": "Portfolio",
+  "url": "https://en.wikipedia.org/wiki/Black%E2%80%93Litterman_model"
+ },
+ {
+  "name": "Hierarchical risk parity",
+  "desc": "Lopez de Prado, 2016. Cluster by correlation, then split weight by inverse variance. No expected-return input.",
+  "category": "Portfolio",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2708678"
+ },
+ {
+  "name": "The deflated Sharpe ratio",
+  "desc": "Bailey and Lopez de Prado. A Sharpe ratio corrected for the number of trials you ran to find it.",
+  "category": "Risk",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2460551"
+ },
+ {
+  "name": "Probability of backtest overfitting",
+  "desc": "Bailey, Borwein, Lopez de Prado and Zhu. A probability that the best in-sample rule is not the best out of sample.",
+  "category": "Risk",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2326253"
+ },
+ {
+  "name": "ARCH",
+  "desc": "Engle, 1982. Variance that depends on recent squared shocks, the start of modern volatility modelling.",
+  "category": "Risk",
+  "url": "https://doi.org/10.2307/1912773"
+ },
+ {
+  "name": "GARCH",
+  "desc": "Bollerslev, 1986. A more parsimonious variance model: lagged variance plus a lagged squared shock.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1016/0304-4076(86)90063-1"
+ },
+ {
+  "name": "Continuous auctions and insider trading",
+  "desc": "Kyle, 1985. How an insider's information leaks into price through the order flow, and what lambda measures.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.2307/1913210"
+ },
+ {
+  "name": "Bid, ask and informed traders",
+  "desc": "Glosten and Milgrom, 1985. The spread as compensation for trading with someone who knows more.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1016/0304-405X(85)90044-3"
+ },
+ {
+  "name": "Optimal execution",
+  "desc": "Almgren and Chriss. A schedule that trades off expected impact against the variance of the shortfall.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.2139/ssrn.53501"
+ },
+ {
+  "name": "High-frequency trading in a limit order book",
+  "desc": "Avellaneda and Stoikov, 2008. A reservation price that moves against inventory, and a spread around it.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1080/14697680701381228"
+ },
+ {
+  "name": "Dealing with inventory risk",
+  "desc": "Gu\u00e9ant, Lehalle and Fernandez-Tapia. A closed form for inventory-aware quotes, approximating the same control problem.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/1105.3115"
+ },
+ {
+  "name": "Empirical asset pricing via machine learning",
+  "desc": "Gu, Kelly and Xiu. Trees and neural nets on the stock cross-section. This is the free NBER copy of the journal article.",
+  "category": "Machine learning",
+  "url": "https://www.nber.org/papers/w25398"
+ },
+ {
+  "name": "Deep learning in asset pricing",
+  "desc": "Chen, Pelger and Zhu. A network that prices the cross-section from characteristics, with the factors coming out of the fit.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/1904.00745"
+ },
+ {
+  "name": "DeepLOB",
+  "desc": "Zhang, Zohren and Roberts. A convolutional network that reads a limit-order-book image and classifies the next move.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/1808.03668"
+ },
+ {
+  "name": "Universal features of price formation",
+  "desc": "Sirignano and Cont. A deep model of the next price change, trained across many stocks, looking for a shared book pattern.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/1803.06917"
+ },
+ {
+  "name": "Neural nets for option pricing: a review",
+  "desc": "Ruf and Wang. A map of papers that price or hedge options with neural networks. It is a reading list with a point of view.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/1911.05620"
+ },
+ {
+  "name": "Classification-based market prediction",
+  "desc": "Dixon, Klabjan and Bang. A deep net that classifies the next return from a short window of features. A forecast, not a filled order.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/1603.08604"
+ },
+ {
+  "name": "LSTM networks for market prediction",
+  "desc": "Fischer and Krauss. Long short-term memory nets on S&P 500 constituents, compared with a memory-less classifier.",
+  "category": "Machine learning",
+  "url": "https://www.econstor.eu/bitstream/10419/157808/1/886576210.pdf"
+ },
+ {
+  "name": "Can ChatGPT forecast stock moves",
+  "desc": "Lopez-Lira and Tang. They ask a language model to score headlines and then look at the next day's return. A test of text, not a system.",
+  "category": "Machine learning",
+  "url": "https://arxiv.org/abs/2304.07619"
+ },
+ {
+  "name": "Taming the factor zoo",
+  "desc": "Feng, Giglio and Xiu. A test for whether a new factor adds anything once the ones you already have are in the model.",
+  "category": "Factors",
+  "url": "https://www.nber.org/papers/w25481"
+ },
+ {
+  "name": "The virtue of complexity",
+  "desc": "Kelly, Malamud and Zhou. A high-dimensional predictor can beat a small one out of sample, under the conditions the paper states.",
+  "category": "Machine learning",
+  "url": "https://doi.org/10.1111/jofi.13298"
+ },
+ {
+  "name": "Statistical arbitrage in US equities",
+  "desc": "Avellaneda and Lee. Each stock is a residual against an ETF or a PCA factor, and the trade is that residual's mean reversion.",
+  "category": "Stat arb",
+  "url": "https://doi.org/10.1080/14697680903124632"
+ },
+ {
+  "name": "Pairs-trading strategies: a review",
+  "desc": "Krauss. A survey of distance, cointegration and machine-learning pairs trades, and of how the reported profits shrink once costs are in.",
+  "category": "Stat arb",
+  "url": "https://www.econstor.eu/bitstream/10419/116783/1/833997289.pdf"
+ },
+ {
+  "name": "Statistical arbitrage on the S&P 500",
+  "desc": "Krauss, Do and Huck. Deep nets, boosted trees and random forests as a residual trade on S&P 500 names. A horse race of models.",
+  "category": "Stat arb",
+  "url": "https://www.econstor.eu/bitstream/10419/130166/1/856307327.pdf"
+ },
+ {
+  "name": "Pairs trading",
+  "desc": "Elliott, van der Hoek and Malcolm. A spread as a mean-reverting state, estimated so the entry is a filter rather than a fixed band.",
+  "category": "Stat arb",
+  "url": "https://doi.org/10.1080/14697680500149370"
+ },
+ {
+  "name": "Does simple pairs trading still work",
+  "desc": "Do and Faff. The Gatev distance rule on later decades, with the decline in the spread and the role of trading costs.",
+  "category": "Stat arb",
+  "url": "https://doi.org/10.2469/faj.v66.n4.1"
+ },
+ {
+  "name": "Characteristics are covariances",
+  "desc": "Kelly, Pruitt and Su. Managed portfolios of characteristics that are also the factors. The free copy is the NBER working paper.",
+  "category": "Factors",
+  "url": "https://www.nber.org/papers/w24540"
+ },
+ {
+  "name": "Shrinking the cross-section",
+  "desc": "Kozak, Nagel and Santosh. A prior that pulls a large characteristic model toward a low-dimensional factor story.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1016/j.jfineco.2019.06.008"
+ },
+ {
+  "name": "Momentum crashes",
+  "desc": "Daniel and Moskowitz. Momentum's left tail in rebounds after panic, and a simple volatility scale that cuts that exposure.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1016/j.jfineco.2015.12.002"
+ },
+ {
+  "name": "Momentum has its moments",
+  "desc": "Barroso and Santa-Clara. Scaling a momentum book by its recent realized volatility, so the bet shrinks when the strategy is wild.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1016/j.jfineco.2014.11.010"
+ },
+ {
+  "name": "Digesting anomalies",
+  "desc": "Hou, Xue and Zhang. The q-factor model: market, size, investment and profitability, offered as a replacement for a long anomaly list.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1093/rfs/hhu068"
+ },
+ {
+  "name": "Replicating anomalies",
+  "desc": "Hou, Xue and Zhang. A broad re-run of published anomalies with one code path. Many of the originals do not survive the common sample.",
+  "category": "Factors",
+  "url": "https://www.nber.org/papers/w23394"
+ },
+ {
+  "name": "Mispricing factors",
+  "desc": "Stambaugh and Yuan. Two factors built from clusters of anomalies, plus size and the market, as a model of mispricing.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1093/rfs/hhw107"
+ },
+ {
+  "name": "Value and momentum everywhere",
+  "desc": "Asness, Moskowitz and Pedersen. Value and momentum in stocks, bonds, currencies and commodities, and the link between them.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/jofi.12021"
+ },
+ {
+  "name": "Buffett's alpha",
+  "desc": "Frazzini, Kabiller and Pedersen. Berkshire as cheap, safe, quality stocks, plus leverage. A factor account of a record, not a recipe.",
+  "category": "Factors",
+  "url": "https://doi.org/10.2469/faj.v74.n4.3"
+ },
+ {
+  "name": "Does publication destroy predictability",
+  "desc": "McLean and Pontiff. Anomaly returns after the paper is public. The drop is the point: a published rule is not a private one.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/jofi.12365"
+ },
+ {
+  "name": "Is there a replication crisis in finance",
+  "desc": "Jensen, Kelly and Pedersen. Most published factors still replicate in their library, with a smaller premium than the original tables.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/jofi.13249"
+ },
+ {
+  "name": "Open source cross-sectional asset pricing",
+  "desc": "Chen and Zimmermann. A public code library of cross-sectional predictors, so a claimed factor can be re-run by someone else.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1561/104.00000112"
+ },
+ {
+  "name": "Investor sentiment and the cross-section",
+  "desc": "Baker and Wurgler. Hard-to-value stocks do worse after high sentiment. The index is theirs. The mechanism is a hypothesis.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/j.1540-6261.2006.00885.x"
+ },
+ {
+  "name": "Equity premium prediction",
+  "desc": "Goyal and Welch. A long list of predictors of the equity premium, most of which fail out of sample against the historical average.",
+  "category": "Factors",
+  "url": "https://repec.som.yale.edu/icfpub/publications/2412.pdf"
+ },
+ {
+  "name": "Short- and long-horizon behavioral factors",
+  "desc": "Daniel, Hirshleifer and Sun. A financing factor and a post-earnings factor, meant to stand in for two behavioral stories.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1093/rfs/hhz069"
+ },
+ {
+  "name": "Maxing out: stocks as lotteries",
+  "desc": "Bali, Cakici and Whitelaw. The highest recent daily return predicts a lower next month. A lottery-demand result, on the NBER copy.",
+  "category": "Factors",
+  "url": "https://www.nber.org/papers/w14804"
+ },
+ {
+  "name": "The short of it",
+  "desc": "Stambaugh, Yu and Yuan. Anomaly profits sit mostly on the short leg, and they are stronger when sentiment is high.",
+  "category": "Factors",
+  "url": "https://www.nber.org/papers/w16898"
+ },
+ {
+  "name": "Risks and returns of cryptocurrency",
+  "desc": "Liu and Tsyvinski. Coin returns against equity, currency and commodity factors, plus attention and momentum in the coin market.",
+  "category": "Factors",
+  "url": "https://www.nber.org/papers/w24877"
+ },
+ {
+  "name": "Common risk factors in cryptocurrency",
+  "desc": "Liu, Tsyvinski and Wu. A market, size and momentum model for coins. The factors are portfolios of coins, not a trading system.",
+  "category": "Factors",
+  "url": "https://www.nber.org/papers/w25882"
+ },
+ {
+  "name": "Trading and arbitrage in cryptocurrency markets",
+  "desc": "Makarov and Schoar. Price gaps for the same coin across exchanges, and how capital controls and constraints keep them open.",
+  "category": "Stat arb",
+  "url": "https://doi.org/10.1016/j.jfineco.2019.07.001"
+ },
+ {
+  "name": "Stylized facts of asset returns",
+  "desc": "Cont. The regularities a return model has to face: heavy tails, volatility clustering, and a slow decay of absolute-return dependence.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1080/713665670"
+ },
+ {
+  "name": "Statistical properties of stock order books",
+  "desc": "Bouchaud, Mezard and Potters. Empirical regularities of a limit-order book: volume, gaps and how a market order walks the book.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/cond-mat/0203511"
+ },
+ {
+  "name": "How markets slowly digest supply and demand",
+  "desc": "Bouchaud, Farmer and Lillo. A long review of order-book facts and the models that try to explain why impact is concave.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/0809.0822"
+ },
+ {
+  "name": "The price impact of order book events",
+  "desc": "Cont, Kukanov and Stoikov. Impact from market orders, limit orders and cancellations, not from trades alone.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/1011.6402"
+ },
+ {
+  "name": "Impact of orders, limits and cancels",
+  "desc": "Eisler, Bouchaud and Kockelkoren. A book-event decomposition of short-term impact, including the events that are not trades.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/0904.0900"
+ },
+ {
+  "name": "Optimal execution with a general book shape",
+  "desc": "Alfonsi, Fruth and Schied. How to split a parent order when the book is not flat. An execution schedule, not an alpha.",
+  "category": "Microstructure",
+  "url": "https://arxiv.org/abs/0708.1756"
+ },
+ {
+  "name": "No-dynamic-arbitrage and market impact",
+  "desc": "Gatheral. Which decay shapes for temporary impact would let a round trip make money for free, and which shapes rule that out.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1080/14697680903373692"
+ },
+ {
+  "name": "A stochastic model for order book dynamics",
+  "desc": "Cont, Stoikov and Talreja. A queueing model of a book that can be simulated, with arrivals, cancels and a price that jumps.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1287/opre.1090.0780"
+ },
+ {
+  "name": "Flow toxicity and liquidity",
+  "desc": "Easley, Lopez de Prado and O'Hara. VPIN, a volume-bucket measure of order-flow toxicity meant to flag stressed liquidity.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1093/rfs/hhs053"
+ },
+ {
+  "name": "A simple implicit bid-ask spread",
+  "desc": "Roll. An effective spread inferred from the serial covariance of price changes, when quote data do not exist.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1111/j.1540-6261.1984.tb03897.x"
+ },
+ {
+  "name": "Illiquidity and stock returns",
+  "desc": "Amihud. A daily illiquidity ratio, absolute return over dollar volume, and its link to expected returns across stocks and over time.",
+  "category": "Microstructure",
+  "url": "https://archive.nyu.edu/bitstream/2451/26706/2/FIN-00-041.pdf"
+ },
+ {
+  "name": "Liquidity risk and expected stock returns",
+  "desc": "Pastor and Stambaugh. A liquidity factor and the return for stocks that fall when market liquidity falls.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1086/374184"
+ },
+ {
+  "name": "Information content of stock trades",
+  "desc": "Hasbrouck. A trade's permanent price impact, separated from the transient bounce, as a measure of private information.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1111/j.1540-6261.1991.tb03749.x"
+ },
+ {
+  "name": "Optimal control of execution costs",
+  "desc": "Bertsimas and Lo. The schedule for a parent order when impact is linear and the trader has a deadline. The ancestor of Almgren-Chriss.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1016/s1386-4181(97)00012-8"
+ },
+ {
+  "name": "Optimal trading and supply-demand dynamics",
+  "desc": "Obizhaeva and Wang. Execution when the book rebuilds after you take liquidity. The free copy is the NBER working paper.",
+  "category": "Microstructure",
+  "url": "https://www.nber.org/papers/w11444"
+ },
+ {
+  "name": "The high-frequency trading arms race",
+  "desc": "Budish, Cramton and Shim. Speed competition on stale quotes, and frequent batch auctions as a design that weakens the race.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1093/qje/qjv027"
+ },
+ {
+  "name": "High-frequency trading and price discovery",
+  "desc": "Brogaard, Hendershott and Riordan. What high-frequency trades contribute to the efficient price, using Nasdaq data. An ECB working-paper copy.",
+  "category": "Microstructure",
+  "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1602.pdf"
+ },
+ {
+  "name": "High frequency market microstructure",
+  "desc": "O'Hara. How microstructure changes when trading is fast: toxicity, the role of the quote, and what a price still means.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1016/j.jfineco.2015.01.003"
+ },
+ {
+  "name": "High-frequency trading and the new market makers",
+  "desc": "Menkveld. A large high-frequency market maker across venues, and how its inventory and quotes behave through the day.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.1016/j.finmar.2013.06.006"
+ },
+ {
+  "name": "Market microstructure invariance",
+  "desc": "Kyle and Obizhaeva. A bet-size scaling that is meant to match trading activity across stocks and across time.",
+  "category": "Microstructure",
+  "url": "https://doi.org/10.3982/ecta10486"
+ },
+ {
+  "name": "Volatility is rough",
+  "desc": "Gatheral, Jaisson and Rosenbaum. Realized volatility behaves like a rough path, rougher than Brownian motion. The empirical paper.",
+  "category": "Risk",
+  "url": "https://arxiv.org/abs/1410.3394"
+ },
+ {
+  "name": "The characteristic function of rough Heston",
+  "desc": "El Euch and Rosenbaum. A rough version of Heston with a characteristic function, so European prices can be computed from it.",
+  "category": "Risk",
+  "url": "https://arxiv.org/abs/1609.02108"
+ },
+ {
+  "name": "Closed-form options with stochastic volatility",
+  "desc": "Heston. A stochastic-volatility model with a characteristic function, used as the default named model for an equity smile.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1093/rfs/6.2.327"
+ },
+ {
+  "name": "The HAR model of realized volatility",
+  "desc": "Corsi. A simple cascade of daily, weekly and monthly realized variance that approximates long memory in volatility.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1093/jjfinec/nbp001"
+ },
+ {
+  "name": "Modeling and forecasting realized volatility",
+  "desc": "Andersen, Bollerslev, Diebold and Labys. Realized variance from high-frequency returns as the thing a volatility model should forecast.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1111/1468-0262.00418"
+ },
+ {
+  "name": "Option valuation using the FFT",
+  "desc": "Carr and Madan. European calls from a characteristic function, by one fast Fourier transform instead of a numerical integral per strike.",
+  "category": "Risk",
+  "url": "https://doi.org/10.21314/jcf.1999.043"
+ },
+ {
+  "name": "The pricing of commodity contracts",
+  "desc": "Black. The futures-option formula. The underlying is a futures price, and the rate enters as the discount, not as a cost of carry on a spot.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1016/0304-405x(76)90024-6"
+ },
+ {
+  "name": "Option pricing with jumps",
+  "desc": "Merton. A diffusion plus a Poisson jump, so the model can put more weight on a crash than Black-Scholes does.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1016/0304-405x(76)90022-2"
+ },
+ {
+  "name": "Option pricing: a simplified approach",
+  "desc": "Cox, Ross and Rubinstein. The binomial tree. American early exercise is a comparison at each node, which Black-Scholes does not do.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1016/0304-405x(79)90015-1"
+ },
+ {
+  "name": "State prices implicit in option prices",
+  "desc": "Breeden and Litzenberger. The risk-neutral density is the second derivative of the call price with respect to the strike.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1086/296025"
+ },
+ {
+  "name": "EGARCH",
+  "desc": "Nelson. An exponential GARCH that lets positive and negative shocks hit variance differently, without a non-negative constraint.",
+  "category": "Risk",
+  "url": "https://doi.org/10.2307/2938260"
+ },
+ {
+  "name": "GJR-GARCH",
+  "desc": "Glosten, Jagannathan and Runkle. A GARCH term that adds extra variance after a negative shock. The leverage effect in a discrete model.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1111/j.1540-6261.1993.tb05128.x"
+ },
+ {
+  "name": "A tale of two time scales",
+  "desc": "Zhang, Mykland and Ait-Sahalia. Realized variance when prices are noisy at high frequency, by combining two sampling scales.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1198/016214505000000169"
+ },
+ {
+  "name": "The variation of certain speculative prices",
+  "desc": "Mandelbrot. Cotton prices have heavier tails than a Gaussian, and variance is not a stable summary of the moves.",
+  "category": "Classics",
+  "url": "https://doi.org/10.1086/294632"
+ },
+ {
+  "name": "American options by least squares",
+  "desc": "Longstaff and Schwartz. Exercise the American option when continuation, estimated by regression on the paths, is worth less than exercise.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1093/rfs/14.1.113"
+ },
+ {
+  "name": "Pricing under rough volatility",
+  "desc": "Bayer, Friz and Gatheral. Option prices when volatility is rough. A pricing paper that follows the empirical roughness result.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1080/14697688.2015.1099717"
+ },
+ {
+  "name": "Do stock prices move too much",
+  "desc": "Shiller. Prices swing more than the later dividends can justify under a constant discount rate. The NBER working paper.",
+  "category": "Classics",
+  "url": "https://www.nber.org/papers/w0456"
+ },
+ {
+  "name": "The adaptive markets hypothesis",
+  "desc": "Lo. Efficiency as something that varies with the ecology of traders, rather than a theorem that is either true or false.",
+  "category": "Classics",
+  "url": "https://doi.org/10.3905/jpm.2004.442611"
+ },
+ {
+  "name": "A reality check for data snooping",
+  "desc": "White. A test of whether the best rule in a large searched set beat the benchmark, after you admit you searched.",
+  "category": "Risk",
+  "url": "https://doi.org/10.1111/1468-0262.00152"
+ },
+ {
+  "name": "Why most machine-learning funds fail",
+  "desc": "Lopez de Prado. Ten ways a machine-learning backtest lies: leakage, multiple testing, and a label that is not a tradable return.",
+  "category": "Machine learning",
+  "url": "https://doi.org/10.3905/jpm.2018.44.6.120"
+ },
+ {
+  "name": "Does the stock market overreact",
+  "desc": "De Bondt and Thaler. Past losers beat past winners over multi-year windows. The long-horizon reversal result.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/j.1540-6261.1985.tb05004.x"
+ },
+ {
+  "name": "Carry trades and global FX volatility",
+  "desc": "Menkhoff, Sarno, Schmeling and Schrimpf. FX carry, and a volatility factor that explains when the carry book loses.",
+  "category": "Factors",
+  "url": "https://openaccess.city.ac.uk/id/eprint/3391/1/CTVOL_R3_v4_paper.pdf"
+ },
+ {
+  "name": "The cross-section of volatility and expected returns",
+  "desc": "Ang, Hodrick, Xing and Zhang. Stocks with high idiosyncratic volatility have had lower next-month returns. The low-vol result's sibling.",
+  "category": "Factors",
+  "url": "https://doi.org/10.1111/j.1540-6261.2006.00836.x"
+ }
+]
